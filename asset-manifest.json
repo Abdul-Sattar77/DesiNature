@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/DesiNature/static/css/main.16d8164a.css",
+    "main.js": "/DesiNature/static/js/main.84f92c7f.js",
+    "static/media/logo.png": "/DesiNature/static/media/logo.da02e1c700e346edeca4.png",
+    "static/media/oil.jpg": "/DesiNature/static/media/oil.ad22abbf9223a56926c3.jpg",
+    "static/media/tuned.jpg": "/DesiNature/static/media/tuned.0d243d6ae77c85e884a7.jpg",
+    "static/media/spice.jpg": "/DesiNature/static/media/spice.0bf9a781740641b68bf8.jpg",
+    "static/media/gheejpeg.jpeg": "/DesiNature/static/media/gheejpeg.27ab40a9fecb4449d28d.jpeg",
+    "index.html": "/DesiNature/index.html",
+    "main.16d8164a.css.map": "/DesiNature/static/css/main.16d8164a.css.map",
+    "main.84f92c7f.js.map": "/DesiNature/static/js/main.84f92c7f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16d8164a.css",
+    "static/js/main.84f92c7f.js"
+  ]
+}
